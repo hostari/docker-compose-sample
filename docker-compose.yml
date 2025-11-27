@@ -46,7 +46,7 @@ services:
       - default
     labels:
       - "traefik.enable=true"
-      - "traefik.http.routers.todo-app.rule=Host(`docker-compose-sample.navegante.app`)"
+      - "traefik.http.routers.todo-app.rule=Host(`docker-compose-sample.navegante.local`)"
       - "traefik.http.routers.todo-app.entrypoints=web"
       - "traefik.http.services.todo-app.loadbalancer.server.port=3000"
 networks:
